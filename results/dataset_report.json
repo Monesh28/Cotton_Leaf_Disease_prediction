@@ -1,0 +1,800 @@
+{
+  "summary": {
+    "source": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton",
+    "layout": "unsplit",
+    "classes_found": [
+      "bacterial_blight",
+      "curl_virus",
+      "fussarium_wilt",
+      "healthy"
+    ],
+    "expected_classes_missing": [],
+    "unexpected_classes": [],
+    "total_files": 1711,
+    "total_valid_unique": 1592,
+    "per_class": {
+      "bacterial_blight": {
+        "total_files": 448,
+        "valid_unique": 432,
+        "corrupted": 0,
+        "duplicates": 16,
+        "non_image": 0,
+        "formats": {
+          ".jpg": 343,
+          ".png": 105
+        }
+      },
+      "curl_virus": {
+        "total_files": 418,
+        "valid_unique": 380,
+        "corrupted": 0,
+        "duplicates": 38,
+        "non_image": 0,
+        "formats": {
+          ".jpg": 385,
+          ".png": 32,
+          ".gif": 1
+        }
+      },
+      "fussarium_wilt": {
+        "total_files": 419,
+        "valid_unique": 395,
+        "corrupted": 0,
+        "duplicates": 24,
+        "non_image": 0,
+        "formats": {
+          ".jpg": 388,
+          ".png": 31
+        }
+      },
+      "healthy": {
+        "total_files": 426,
+        "valid_unique": 385,
+        "corrupted": 0,
+        "duplicates": 41,
+        "non_image": 0,
+        "formats": {
+          ".jpg": 411,
+          ".png": 14,
+          ".webp": 1
+        }
+      }
+    },
+    "problem_files": [
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact248.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact179.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact249.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact180.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact250.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact181.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact255.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact186.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact256.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact187.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact257.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact188.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact258.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact189.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact355.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to 2015-angular-leaf-spot-colquitt-county-2.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact396.png",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact395.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact445.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact443.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact447.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact447 - Copy.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bact85.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact81.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bb - Copy.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact439.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\bb.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to bact439.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\leaf-blight-7-13-16-225x300.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to leaf-blight-7-13-16-225x300 - Copy.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\bacterial_blight\\P1010086jpg.jpg",
+        "class": "bacterial_blight",
+        "status": "duplicate",
+        "detail": "identical to P1010086jpg - Copy.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl105.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl103.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl112.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl1 (2).jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl117.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl115.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl118.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl114.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl130.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl126.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl131.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl127.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl148.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl147.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl189.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl187.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl190.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl186.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl204.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl199.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl207.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl205.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl214.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl155.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl215.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl156.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl216.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl157.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl249.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl249 - Copy.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl250.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl250 - Copy.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl258.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl255.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl267.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl17.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl371.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl162.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl372.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl163.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl373.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl164.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl379.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl299.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl380.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl300.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl381.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl301.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl382.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl302.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl387.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to cotton-leaf-curl-virus-cotton-1595427323.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl42.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl363.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl45 - Copy.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl0.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl45.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl0.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl50.png",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl43.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl57.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl376.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl8.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl343.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl91.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl307.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl92.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl308.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curl93.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl309.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\curlvirus1.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl299.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\images (2).jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl421.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\curl_virus\\images.jpg",
+        "class": "curl_virus",
+        "status": "duplicate",
+        "detail": "identical to curl1 (2).jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\done21.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to FOV4-leaf-symptoms-courtesy-UC-Davis_468x351.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\done23.png",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to Figure-2B.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus116.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done11.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus120.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done12.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus128.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done13.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus136.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done14.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus144.png",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done15.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus153.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done16.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus159.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done17.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus16.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done1.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus167.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done18.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus175.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done19.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus198.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done20.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus222.png",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to Figure-2A.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus24.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to fus20.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus310.JPG",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to fus309.JPG"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus33.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done5.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus346.png",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to foliar-damage-from-fusarium-oxysporum.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus41.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done6.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus57.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done8.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus64.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done8 (2).jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus72.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done9.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus84.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done10.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\fussarium_wilt\\fus9.jpg",
+        "class": "fussarium_wilt",
+        "status": "duplicate",
+        "detail": "identical to done.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h109.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h108.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h130.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h125.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h140.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h137.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h154.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h152.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h155.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h147.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h179.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h177.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h194.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h192.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h195.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h192.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h205.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h202.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h212.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h211.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h220.png",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h219.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h245.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h241.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h296.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h294.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h302.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h295.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h303.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h301.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h305.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h289.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h309.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h114.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h321.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h318.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h341.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h277.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h354.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h350.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h364.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h260.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h389.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h386.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h395.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h279.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h396.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h333.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h398.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h276.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h399.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h277.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h401.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h394.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h404.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h334.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h416.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h392.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h42.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h41.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h4201.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h394.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h425.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h420.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h477.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h447.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h484.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to 555.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h484.png",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h378.png"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h488.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h390.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h498.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h388.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h51.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h47.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h58.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h57.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h66.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h65.jpg"
+      },
+      {
+        "file": "D:\\New folder\\cotton_leaf_disease_project\\data\\cotton\\healthy\\h95.jpg",
+        "class": "healthy",
+        "status": "duplicate",
+        "detail": "identical to h91.jpg"
+      }
+    ]
+  },
+  "split_counts": {
+    "train": {
+      "bacterial_blight": 302,
+      "curl_virus": 266,
+      "fussarium_wilt": 276,
+      "healthy": 270
+    },
+    "val": {
+      "bacterial_blight": 65,
+      "curl_virus": 57,
+      "fussarium_wilt": 59,
+      "healthy": 58
+    },
+    "test": {
+      "bacterial_blight": 65,
+      "curl_virus": 57,
+      "fussarium_wilt": 60,
+      "healthy": 57
+    }
+  }
+}

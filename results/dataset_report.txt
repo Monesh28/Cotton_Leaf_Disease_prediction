@@ -1,0 +1,73 @@
+DATASET REPORT
+============================================================
+Source folder : D:\New folder\cotton_leaf_disease_project\data\cotton
+Layout        : unsplit
+Classes found : bacterial_blight, curl_virus, fussarium_wilt, healthy
+Total files   : 1711
+Valid unique images : 1592
+
+class                  files   valid  corrupt  dupes  non-img  formats
+------------------------------------------------------------------------------
+bacterial_blight         448     432        0     16        0  {'.jpg': 343, '.png': 105}
+curl_virus               418     380        0     38        0  {'.jpg': 385, '.png': 32, '.gif': 1}
+fussarium_wilt           419     395        0     24        0  {'.jpg': 388, '.png': 31}
+healthy                  426     385        0     41        0  {'.jpg': 411, '.png': 14, '.webp': 1}
+
+Problem files (119):
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact248.png identical to bact179.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact249.png identical to bact180.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact250.png identical to bact181.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact255.png identical to bact186.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact256.png identical to bact187.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact257.png identical to bact188.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact258.png identical to bact189.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact355.jpg identical to 2015-angular-leaf-spot-colquitt-county-2.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact396.png identical to bact395.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact445.jpg identical to bact443.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact447.jpg identical to bact447 - Copy.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bact85.jpg identical to bact81.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bb - Copy.jpg identical to bact439.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\bb.jpg identical to bact439.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\leaf-blight-7-13-16-225x300.jpg identical to leaf-blight-7-13-16-225x300 - Copy.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\bacterial_blight\P1010086jpg.jpg identical to P1010086jpg - Copy.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl105.jpg identical to curl103.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl112.jpg identical to curl1 (2).jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl117.jpg identical to curl115.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl118.jpg identical to curl114.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl130.jpg identical to curl126.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl131.jpg identical to curl127.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl148.jpg identical to curl147.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl189.jpg identical to curl187.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl190.jpg identical to curl186.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl204.jpg identical to curl199.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl207.jpg identical to curl205.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl214.jpg identical to curl155.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl215.jpg identical to curl156.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl216.jpg identical to curl157.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl249.jpg identical to curl249 - Copy.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl250.jpg identical to curl250 - Copy.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl258.jpg identical to curl255.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl267.jpg identical to curl17.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl371.jpg identical to curl162.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl372.jpg identical to curl163.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl373.jpg identical to curl164.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl379.jpg identical to curl299.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl380.jpg identical to curl300.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl381.jpg identical to curl301.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl382.jpg identical to curl302.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl387.jpg identical to cotton-leaf-curl-virus-cotton-1595427323.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl42.jpg identical to curl363.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl45 - Copy.jpg identical to curl0.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl45.jpg identical to curl0.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl50.png identical to curl43.png
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl57.jpg identical to curl376.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl8.jpg identical to curl343.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl91.jpg identical to curl307.jpg
+  [duplicate] D:\New folder\cotton_leaf_disease_project\data\cotton\curl_virus\curl92.jpg identical to curl308.jpg
+  ... (see dataset_report.json for the full list)
+
+SPLIT (stratified per class, seed=42)
+------------------------------------------------------------------------------
+train : total   1114  {'bacterial_blight': 302, 'curl_virus': 266, 'fussarium_wilt': 276, 'healthy': 270}
+val   : total    239  {'bacterial_blight': 65, 'curl_virus': 57, 'fussarium_wilt': 59, 'healthy': 58}
+test  : total    239  {'bacterial_blight': 65, 'curl_virus': 57, 'fussarium_wilt': 60, 'healthy': 57}
